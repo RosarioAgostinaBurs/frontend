@@ -1,0 +1,285 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #fffffe;
+    font-family: 'Montserrat', sans-serif;
+    color: #232323;
+}
+
+h1 {
+    color: #078080;
+    font-weight: 700;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+h2{
+    font-size: 1.7rem;
+    color: #f45d48;
+    font-weight: 700;
+}
+
+p, li, pre {
+    font-family: 'Montserrat', sans-serif;
+}
+
+footer {
+    background-color: #078080;
+    color: #fffffe;
+    text-align: center;
+    padding: 30px;
+    width: 100%;
+    margin-top: 40px;
+}
+
+main {
+    min-height: 80vh;
+    padding: 20px;
+}
+
+.form-container form 
+{
+    display: flex;
+    align-items: row;
+    flex-direction: column;
+    width: 50vw;
+    background-color: #07808026;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: -8px 6px 23px -12px rgba(0, 0, 0, 0.53);
+    padding-left: 4rem;
+    padding-right: 4rem;
+}
+
+.form-container label 
+{
+    color: #f45d48;
+    font-weight: 600;
+    font-size: 1.10rem;
+    padding-bottom: 0.2rem;
+    text-align: left;
+}
+
+.form-container input 
+{
+    min-height: 1.8rem;
+    margin-bottom: 1.2rem;
+    border: none;
+    border-radius: 4px;
+    background-color: #ffffff;
+    border-bottom: solid 2px #078080;
+}
+
+.form-container button {
+    margin-top: 0.5rem;
+    margin-bottom: 1.3rem;
+    background-color: #f45d48;
+    color: #fff;
+    font-weight: 700;
+    width: 40%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.alert {
+    background-color: #ff00004f;
+    margin-top: 1rem;
+    border-radius: 10px;
+    border: solid 2px #b50000;
+}
+
+.alert h4 {
+    color: #b50000;
+}
+
+header {
+    border-bottom: 2px solid #078080;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    margin: 0 auto;
+}
+
+nav h1 {
+    margin: 0;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 10px;
+    margin: 0;
+}
+
+.menu a {
+    color: #f45d48;
+    text-decoration: none;
+    padding: 6px;
+    transition: 0.2s ease;
+    font-weight: 600;
+  }
+
+.menu a:hover {
+  text-decoration: underline;
+}
+
+.menu a.active {
+    text-decoration: underline;
+}
+
+.usuario-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.usuario-info p {
+    margin: 0;
+    color: #078080;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+
+.usuario-info button {
+    background: transparent;
+    color: #078080;
+    border: 2px solid #078080;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s ease;
+    display: flex;
+    align-items: center;
+}
+
+.usuario-info button:hover {
+    background: #078080;
+    color: #fff;
+}
+
+.bienvenida {
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+.home-cards {
+    display: flex;
+    gap: 4rem;
+    justify-content: space-between;
+    max-width: 900px;
+    margin: auto;
+    margin-top: 3rem;
+}
+
+.card {
+    border-radius: 10px;
+    background-color: #e2f0ffc7;
+    padding: 2rem 3rem;
+    box-shadow: -8px 6px 23px -12px rgba(0, 0, 0, 0.33);
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #f45d48;
+    font-size: 1.3rem;
+    margin-bottom: 0;
+    border: none;
+    padding: 0;
+}
+
+.card a {
+    font-weight: 600;
+    color: #646cff;
+    border: solid 2px #646cff;
+    border-radius: 5px;
+    padding: 0.5rem 1.5rem;
+}
+
+.card a:hover {
+    background-color: #d3d5fb;
+}
+
+.card p {
+    color: #078080;
+    font-weight: 500;
+    padding-bottom: 0.5rem;
+}
+
+footer {
+    border-top: solid 2px #078080;
+    background-color: #fff;
+    color: #078080;
+    text-align: center;
+    padding: 30px;
+    width: 100%;
+    margin-top: 40px;
+}
+
+.listado {
+    text-align: left;
+    background-color: #f5f5f5;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    width: 70vw;
+    margin-top: 2rem;
+}
+
+.card-listado {
+    border-top: solid 1px #cdcdcd;
+    padding-bottom: 1rem;
+    padding-top: 1rem;
+}
+
+.card-listado h3 {
+    color: #078080;
+    border-left: solid 2px;
+    padding-left: 0.5rem;
+}
+
+.aniadir
+{
+  text-decoration: underline;
+}
+
+.btn-eliminar button {
+    background-color: #ed0000;
+    color: #fff;
+    font-weight: 700;
+}
+
+.btn-eliminar-listado button {
+    color: red;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.elim-can {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.btns-crud {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn-editar-listado button {
+    color: #b8b81f;
+    font-weight: 700;
+    text-decoration: underline;
+}
